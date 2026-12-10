@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/MyVidCraft.AI/main/assets/banner.svg" alt="MyVidCraft.AI" width="100%"/></p>
+
 # MyVidCraft.ai
 
 Text in, finished episode out: a niche becomes a content strategy, a two-speaker
